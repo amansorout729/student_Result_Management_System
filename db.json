@@ -1,0 +1,32 @@
+{
+  "students": [
+    {
+      "id": "7c9f",
+      "name": "Aman",
+      "section": "cb",
+      "marks": 90,
+      "grade": "A+"
+    },
+    {
+      "id": "4a25",
+      "name": "Aman",
+      "section": "cb",
+      "marks": 90,
+      "grade": "A+"
+    },
+    {
+      "id": "f0cf",
+      "name": "sdfghjki",
+      "section": "cd",
+      "marks": 89,
+      "grade": "A+"
+    },
+    {
+      "id": "d522",
+      "name": "tozi",
+      "section": "cd",
+      "marks": 89,
+      "grade": "A+"
+    }
+  ]
+}
